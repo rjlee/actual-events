@@ -118,7 +118,7 @@ async function startServer({
 
   wss.on('connection', (ws, req) => {
     // Parse filters from query string
-    let filter = () => true;
+    let filter;
     try {
       const u = new URL(req.url, 'http://localhost');
       filter = compileFilter(
