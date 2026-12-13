@@ -1,3 +1,11 @@
+## [1.0.1](https://github.com/rjlee/actual-events/compare/v1.0.0...v1.0.1) (2026-12-13)
+
+
+### Bug Fixes
+
+* **ci:** bump Node.js to 26.13.0 for semantic-release 26 ([61398fb](https://github.com/rjlee/actual-events/commit/61398fb945badaa14e5cc9a81f801cdd75453275))
+* resolve ESLint 10 no-useless-assignment violation ([b6ff36c](https://github.com/rjlee/actual-events/commit/b6ff36ca3503caa4df18ab06d689d3d39f34f2d7))
+
 # 1.0.0 (2025-11-07)
 
 
